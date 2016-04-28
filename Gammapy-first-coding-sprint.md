@@ -21,6 +21,8 @@ If you want to work on Gammapy-related projects (e.g. Fermi-LAT analysis, SED mo
 
 If you haven't contributed to Gammapy, but would like to apply it to your science analysis or start contributing, you are welcome! It's always best if people work on code that they need for their own science work. So if Gammapy is missing some feature you want, this coding sprint is a good opportunity to make it happen, together with Python and data analysis experts. (But note that this is a coding sprint, different from the [PyGamma15](http://gammapy.github.io/PyGamma15/) workshop we did last year, which was mostly focused on presentations and tutorials, not coding.)
 
+## Fermi-IACT in July?
+
 We are considering doing a second coding sprint shortly after, in the week July 4 - July 8. Depending on who can come, the second one could focus on joint Fermi-LAT & IACT analysis or on science verification and to get started on paper writing. For that week in July it might even be possible for people from the US to come to Heidelberg, because the week after the [Gamma 2016](https://www.mpi-hd.mpg.de/hd2016/pages/news.php) conference takes place.
 There's also the option of doing this second even in Paris.
 If you're interested in that, please email [Christoph](https://github.com/cdeil)
