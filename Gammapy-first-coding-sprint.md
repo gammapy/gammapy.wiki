@@ -2,8 +2,8 @@
 
 Basic info on the first Gammapy coding sprint:
 * Location: [MPIK Heidelberg](https://www.mpi-hd.mpg.de/mpi/en/start/).
-* Start: Monday, June 6, 2016 at 2 pm
-* End: Friday, June 10, 2016 at 1 pm
+* Start: **Monday, June 6, 2016 at 2 pm**
+* End: **Friday, June 10, 2016 at 1 pm**
 * Room (tbc): Video-conference room in the library building (up the stairs, to the right)
 
 Questions? -- email the local organisers: [Christoph](https://github.com/cdeil), [Johannes](https://github.com/joleroi/), [Axel](https://github.com/adonath/).
@@ -24,6 +24,11 @@ If you haven't contributed to Gammapy, but would like to apply it to your scienc
 We are considering doing a second coding sprint shortly after, in the week July 4 - July 8. Depending on who can come, the second one could focus on joint Fermi-LAT & IACT analysis or on science verification and to get started on paper writing. For that week in July it might even be possible for people from the US to come to Heidelberg, because the week after the [Gamma 2016](https://www.mpi-hd.mpg.de/hd2016/pages/news.php) conference takes place.
 There's also the option of doing this second even in Paris.
 If you're interested in that, please email [Christoph](https://github.com/cdeil)
+
+# Logistics
+
+There's some information on busses and accomodations [here](http://gammapy.github.io/PyGamma15/#join).
+If you'd like to stay in the MPIK guest house or have any questions, please email [Christoph](https://github.com/cdeil).
 
 # Participants
 
