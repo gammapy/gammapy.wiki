@@ -38,8 +38,10 @@ Anyone is welcome to join!
 
 If you'd like to participate, please add your name here or email [Christoph](https://github.com/cdeil).
 
-1. Christoph Deil (MPIK, Heidelberg)
-1. Axel Donath (MPIK, Heidelberg)
-1. Johannes King (MPIK, Heidelberg)
+1. Helen Poon (MPIK, Heidelberg)
 1. Lea Jouvin (APC, Paris)
+1. Axel Donath (MPIK, Heidelberg)
+1. Christoph Deil (MPIK, Heidelberg)
+1. Johannes King (MPIK, Heidelberg)
+1. Julien Lefaucheur (LUTH, Paris)
 1. Regis Terrier (APC, Paris)
