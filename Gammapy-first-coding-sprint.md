@@ -4,7 +4,7 @@ Basic info on the first Gammapy coding sprint:
 * Location: [MPIK Heidelberg](https://www.mpi-hd.mpg.de/mpi/en/start/).
 * Start: **Monday, June 6, 2016 at 2 pm**
 * End: **Friday, June 10, 2016 at 1 pm**
-* Room (tbc): Video-conference room in the library building (up the stairs, to the right)
+* Room: Video-conference room in the library building #12 (up the stairs, to the right, see [MPIK site map](https://www.mpi-hd.mpg.de/mpi/en/contact/access-and-site-map/))
 
 Questions? -- email the local organisers: [Christoph](https://github.com/cdeil), [Johannes](https://github.com/joleroi/), [Axel](https://github.com/adonath/).
 
