@@ -7,12 +7,12 @@ Basic info on the first Gammapy coding sprint:
 * Room: Conference room in the library building #12
   (see [MPIK site map](https://www.mpi-hd.mpg.de/mpi/en/contact/access-and-site-map/), up the stairs, to the right)
 
-Questions? -- email the local organisers: [Christoph](https://github.com/cdeil), [Johannes](https://github.com/joleroi/), [Axel](https://github.com/adonath/).
+If you have a questions, please email [Christoph](https://github.com/cdeil).
 
 If you're in Heidelberg and would like to come by earlier on Monday or stay for Friday afternoon,
 that's OK ... the MPIK people will be around anyways. Also, if you can only attend partly, that's fine.
 
-Remote participation will be possible via Github and chat on Slack or Google hangouts, but probably no videoconferencing.
+Remote participation will be possible via Github and chat on Slack or Google hangouts, but no videoconferencing.
 
 # About
 
