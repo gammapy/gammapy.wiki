@@ -20,9 +20,14 @@ If you haven't contributed to Gammapy, but would like to apply it to your scienc
 # Agenda
 
 * Monday afternoon: overview and discussion
+  * Christoph: Gammapy status
+  * All: what are the goals for Gammapy 1.0 and the Gammapy paper?
+  * All: what do you want to work on this week?
 * Tuesday to Friday: work on code, tests, docs, ...
 
-Let's use Github issues and this milestone to plan our work for this week: https://github.com/gammapy/gammapy/milestones/PyGamma1
+Planning happens here:
+* High-level: https://trello.com/gammapy
+* Detailed: https://github.com/gammapy/gammapy/milestones/PyGamma1
 
 # Logistics
 
