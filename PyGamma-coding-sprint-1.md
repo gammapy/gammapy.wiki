@@ -9,11 +9,6 @@ Basic info on the first Gammapy coding sprint:
 
 If you have a questions, please email [Christoph](https://github.com/cdeil).
 
-If you're in Heidelberg and would like to come by earlier on Monday or stay for Friday afternoon,
-that's OK ... the MPIK people will be around anyways. Also, if you can only attend partly, that's fine.
-
-Remote participation will be possible via Github and chat on Slack or Google hangouts, but no videoconferencing.
-
 # About
 
 This is an opportunity for the existing group of developers to meet and talk. We'll also do some project planning - features and timeline for 1.0, science verification, paper. Most of the time will be spent writing and discussing code in groups of two or three.
@@ -22,10 +17,18 @@ If you want to work on Gammapy-related projects (e.g. Fermi-LAT analysis, SED mo
 
 If you haven't contributed to Gammapy, but would like to apply it to your science analysis or start contributing, you are welcome! It's always best if people work on code that they need for their own science work. So if Gammapy is missing some feature you want, this coding sprint is a good opportunity to make it happen, together with Python and data analysis experts. (But note that this is a coding sprint, different from the [PyGamma15](http://gammapy.github.io/PyGamma15/) workshop we did last year, which was mostly focused on presentations and tutorials, not coding.)
 
+# Agenda
+
+* Monday afternoon: overview and discussion
+* Tuesday to Friday: work on code, tests, docs, ...
+
+Let's use Github issues and this milestone to plan our work for this week: https://github.com/gammapy/gammapy/milestones/PyGamma1
+
 # Logistics
 
 There's some information on busses and accomodations [here](http://gammapy.github.io/PyGamma15/#join).
 If you'd like to stay in the MPIK guest house or have any questions, please email [Christoph](https://github.com/cdeil).
+
 
 # Participants
 
