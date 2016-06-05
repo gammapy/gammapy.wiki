@@ -14,7 +14,12 @@ Other resources:
 
 ## Notes
 
-* 
+Sometimes we use this wiki to take some notes.
+It's a pretty random collection of stuff that we'll probably move to the official docs or remove at some point.
+
+* https://github.com/gammapy/gammapy/wiki/Sherpa-Model-Integration
+* https://github.com/gammapy/gammapy/wiki/Fermi-LAT-pointlike-analysis
+* https://github.com/gammapy/gammapy/wiki/IPython-Notebook-with-Remote-Kernel
 
 ## GSoC
 
