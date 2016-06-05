@@ -11,8 +11,9 @@ Other resources:
 For long-term planning we use Trello (https://trello.com/gammapy).
 
 The next major milestones of the project are
-* [Gammapy 1.0](https://trello.com/b/sOVM8Wr4/gammapy-1-0)
-* [Gammapy paper](https://trello.com/b/WeHIlS2u/gammapy-paper)
+* Gammapy 0.5 - [Trello board](https://trello.com/b/AKj5rA7Q/gammapy-0-5), [Github milestone](https://github.com/gammapy/gammapy/milestones/0.5)
+* Gammapy 1.0 - [Trello board](https://trello.com/b/sOVM8Wr4/gammapy-1-0), [Github milestone](https://github.com/gammapy/gammapy/milestones/1.0)
+* Gammapy paper - [Trello board](https://trello.com/b/WeHIlS2u/gammapy-paper)
 
 Gammapy development mostly happens via Github [issues](https://github.com/gammapy/gammapy/issues) and [pull requests](https://github.com/gammapy/gammapy/pulls). Every issue has a person and [milestone](https://github.com/gammapy/gammapy/milestones) assigned (but the assignee doesn't "own" that part of the code ... everyone can make pull requests with additions or proposing changes any time).
 
