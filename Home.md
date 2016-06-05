@@ -10,7 +10,10 @@ Other resources:
 
 ## Meetings
 
-* 
+* 2015-11 -- PyGamma15 workshop [webpage](http://gammapy.github.io/PyGamma15/)
+* 2016-04 -- IACT DL3 meeting [webpage](https://github.com/open-gamma-ray-astro/2016-04_IACT_DL3_Meeting)
+* 2016-06 -- PyGamma coding sprint 1 [wiki page](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-1)
+* 2016-07 -- PyGamma coding sprint 2 [wiki page](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-2)
 
 ## Notes
 
