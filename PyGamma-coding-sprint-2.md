@@ -14,17 +14,18 @@ If you have a questions, please email [Christoph](https://github.com/cdeil).
 
 ## Agenda
 
-The agenda will depend on who will come.
-There's lots of stuff to work on, e.g.
+We don't have an agenda yet. It depends on who has time to come and what the participants want to work on.
 
-* Coding on Gammapy, Fermipy, pointlike, Naima, ...
-* Start planning and writing the Gammapy paper
-* HESS data analysis and testing open-source tools agains the HESS software
-* CTA science simulations
-* Joint IACT - Fermi analysis
+* Codes for gamma-ray astronomy, e.g. Gammapy, Fermipy, pointlike, Naima, ...
+* [Data formats for gamma-ray astronomy](https://github.com/open-gamma-ray-astro/gamma-astro-data-formats/)
+* Data analysis for HESS, CTA, Fermi, HAWC (methods, testing, joint analysis, ...)
+
+Other suggestions welcome!
 
 ## Participants
 
 Anyone is welcome to join!
 
 Please add your name here if you're considering joining and would like to be in CC in email communications for this coding sprint.
+
+1. Christoph Deil
