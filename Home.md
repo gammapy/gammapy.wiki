@@ -23,6 +23,13 @@ Gammapy development mostly happens via Github [issues](https://github.com/gammap
 * 2016-06 - PyGamma coding sprint 1 @ Heidelberg ([wiki page](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-1))
 * 2016-07 - PyGamma coding sprint 2 @ Heidelberg ([wiki page](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-2))
 
+## GSoC
+
+Gammapy has participated in Google summer of code 2015 and 1016.
+
+* https://github.com/gammapy/gammapy/wiki/Gammapy-GSoC-2015-ideas
+* http://openastronomy.org/gsoc/gsoc2016/ideas.html#Astropy
+
 ## Notes
 
 Sometimes we use this wiki to take some notes.
@@ -31,10 +38,3 @@ It's a pretty random collection of stuff that we'll probably move to the officia
 * https://github.com/gammapy/gammapy/wiki/Sherpa-Model-Integration
 * https://github.com/gammapy/gammapy/wiki/Fermi-LAT-pointlike-analysis
 * https://github.com/gammapy/gammapy/wiki/IPython-Notebook-with-Remote-Kernel
-
-## GSoC
-
-Gammapy has participated in Google summer of code 2015 and 1016.
-
-* https://github.com/gammapy/gammapy/wiki/Gammapy-GSoC-2015-ideas
-* http://openastronomy.org/gsoc/gsoc2016/ideas.html#Astropy
