@@ -23,7 +23,7 @@ It's a pretty random collection of stuff that we'll probably move to the officia
 
 ## GSoC
 
-Google summer of code:
+Gammapy has participated in Google summer of code 2015 and 1016.
 
-* 
-* 
+* https://github.com/gammapy/gammapy/wiki/Gammapy-GSoC-2015-ideas
+* http://openastronomy.org/gsoc/gsoc2016/ideas.html#Astropy
