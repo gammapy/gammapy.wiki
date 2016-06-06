@@ -20,7 +20,7 @@ If you haven't contributed to Gammapy, but would like to apply it to your scienc
 # Agenda
 
 * Monday afternoon: overview and discussion
-  * Christoph: Gammapy status
+  * Christoph: Gammapy status (see below)
   * All: what are the goals for Gammapy 1.0 and the Gammapy paper?
   * All: what do you want to work on this week?
 * Tuesday to Friday: work on code, tests, docs, ...
@@ -46,3 +46,20 @@ TODO: add group photo
 1. Johannes King (MPIK, Heidelberg)
 1. Julien Lefaucheur (LUTH, Paris)
 1. Regis Terrier (APC, Paris)
+
+# Introduction
+
+This is a short introduction to Gammapy and some info on status and planning.
+
+## Status / plan
+
+* Gammapy ...
+* https://gammapy.readthedocs.io/en/latest/changelog.html#april-20-2016
+
+## What to work on this week?
+
+* ...
+
+# Summary
+
+TODO: write up summary of discussions and work at this coding sprint.
