@@ -20,7 +20,7 @@ If you haven't contributed to Gammapy, but would like to apply it to your scienc
 # Agenda
 
 * Monday afternoon: overview and discussion
-  * Christoph: Gammapy status (see below)
+  * Christoph: Gammapy status and plan overview (see sections below)
   * All: what are the goals for Gammapy 1.0 and the Gammapy paper?
   * All: what do you want to work on this week?
 * Tuesday to Friday: work on code, tests, docs, ...
@@ -35,8 +35,8 @@ If you haven't contributed to Gammapy, but would like to apply it to your scienc
   * April 2016 - IACT DL3 meeting (not just CTA, but all participants were CTA members) ([pdf](https://github.com/open-gamma-ray-astro/2016-04_IACT_DL3_Meeting/blob/master/presentations/2016-04_IACT_DL3_Meeting_Deil_Gammapy.pdf))
   * May 2016 - CTA collaboration meeting ([pdf](https://www.cta-observatory.org/indico/contributionDisplay.py?contribId=66&sessionId=10&confId=1046))
   * Hasn't been announced CTA-PHYS (because we don't have much useful stuff for CTA science simulations yet)
+* [Gammapy 0.4 release in April 2016](https://gammapy.readthedocs.io/en/latest/changelog.html#april-20-2016)
 * This is our first coding sprint (all Gammapy devs and HESS people).
-* https://gammapy.readthedocs.io/en/latest/changelog.html#april-20-2016
 
 ## Next steps 
 
@@ -62,13 +62,6 @@ If you haven't contributed to Gammapy, but would like to apply it to your scienc
 * Documentation
 * Time series analysis (Helen)
 * ... what do you want to work on?
-
-## Planning
-
-If we want, we can use Github issues or Trello to plan the work (but we don't have to):
-
-* High-level: https://trello.com/gammapy
-* Detailed: https://github.com/gammapy/gammapy/milestones/PyGamma1
 
 
 # Summary
