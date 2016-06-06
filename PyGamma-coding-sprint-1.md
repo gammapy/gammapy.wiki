@@ -37,10 +37,21 @@ Planning happens here:
 * Presented a few times in CTA
   * [Kashiwa](https://www.cta-observatory.org/indico/contributionDisplay.py?contribId=66&sessionId=10&confId=1046)
 * This is our first coding sprint (all Gammapy devs and HESS people).
-* We'll do a second [here](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-2)
 * https://gammapy.readthedocs.io/en/latest/changelog.html#april-20-2016
 
 ## Next steps 
+
+* A second coding sprint at MPIK July 4 - 8 (see preliminary info [here](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-2))
+* Gammapy 0.5 release July 7 (see [Trello board](https://trello.com/b/AKj5rA7Q/gammapy-0-5), [Github milestone](https://github.com/gammapy/gammapy/milestones/0.5)):
+  * Basis for [Gamma 2016 conference poster on Gammapy](https://github.com/gammapy/gamma2016-gammapy-poster)
+  * Basis for "final" [HESS X-check task](https://hess-confluence.desy.de/confluence/display/HESS/Cross-checks+of+HESS+analysis+with+open+source+tools)
+  * Major goal (tbd): solid "classical analysis". Be able to reproduce HGPS maps and catalog from event lists?
+  * Major goal (tbd): good "getting started" guide and example IPython notebooks (using HESS DL3 DR as example files)
+  * Is this a goal? Have useful stuff for CTA science simulation?
+* Gammapy 1.0
+  * See [Trello board](https://trello.com/b/sOVM8Wr4/gammapy-1-0), [Github milestone](https://github.com/gammapy/gammapy/milestones/1.0)
+* Gammapy paper
+  * See [Trello board](https://trello.com/b/WeHIlS2u/gammapy-paper)
 
 ## What to work on this week?
 
