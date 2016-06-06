@@ -55,7 +55,14 @@ Planning happens here:
 
 ## What to work on this week?
 
-* ...
+* Work out big-picture code organisation (which sub-packages we have and how they relate)
+* Work out analysis chain patterns (how to configure analyses, run them, process many observations)
+* 1D spectral analysis (fully integrate hspec, energy-dependent alpha)
+* Stacked image analysis (PSF, Bg modeling, exposure)
+* Testing against HESS software
+* Documentation
+* Time series analysis (Helen)
+* ... what do you want to work on?
 
 # Summary
 
