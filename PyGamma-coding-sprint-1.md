@@ -25,10 +25,6 @@ If you haven't contributed to Gammapy, but would like to apply it to your scienc
   * All: what do you want to work on this week?
 * Tuesday to Friday: work on code, tests, docs, ...
 
-Planning happens here:
-* High-level: https://trello.com/gammapy
-* Detailed: https://github.com/gammapy/gammapy/milestones/PyGamma1
-
 ## Status summary
 
 * Gammapy has been under development for the past 2 years. Mostly as a side project, progress has been slow, but now the project is growing and picking up speed (see [Gammapy on OpenHub](https://www.openhub.net/p/gammapy)).
@@ -66,6 +62,14 @@ Planning happens here:
 * Documentation
 * Time series analysis (Helen)
 * ... what do you want to work on?
+
+## Planning
+
+If we want, we can use Github issues or Trello to plan the work (but we don't have to):
+
+* High-level: https://trello.com/gammapy
+* Detailed: https://github.com/gammapy/gammapy/milestones/PyGamma1
+
 
 # Summary
 
