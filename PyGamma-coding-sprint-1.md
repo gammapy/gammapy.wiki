@@ -33,10 +33,12 @@ Planning happens here:
 
 * Gammapy has been under development for the past 2 years. Mostly as a side project, progress has been slow, but now the project is growing and picking up speed (see [Gammapy on OpenHub](https://www.openhub.net/p/gammapy)).
 * Presented several times in HESS
-  * October 2015 South Africa collaboration meeting by Christoph ([pdf](https://hess-confluence.desy.de/confluence/download/attachments/15306982/2015-10-14_Gammapy_SouthAfrica.pdf?version=1&modificationDate=1444836025130&api=v2&download=true))
-  * April 2016 Sweden Collaboration meeting by Johannes ([pdf](https://hess-confluence.desy.de/confluence/download/attachments/17279122/gammapy_presentation_vaexjoe.pdf?version=1&modificationDate=1461221873997&api=v2&download=true))
-* Presented a few times in CTA
-  * [Kashiwa](https://www.cta-observatory.org/indico/contributionDisplay.py?contribId=66&sessionId=10&confId=1046)
+  * October 2015 South Africa collaboration meeting ([pdf](https://hess-confluence.desy.de/confluence/download/attachments/15306982/2015-10-14_Gammapy_SouthAfrica.pdf?version=1&modificationDate=1444836025130&api=v2&download=true))
+  * April 2016 Sweden Collaboration meeting ([pdf](https://hess-confluence.desy.de/confluence/download/attachments/17279122/gammapy_presentation_vaexjoe.pdf?version=1&modificationDate=1461221873997&api=v2&download=true))
+* Presented a few times in CTA-DATA
+  * April 2016 - IACT DL3 meeting (not just CTA, but all participants were CTA members) ([pdf](https://github.com/open-gamma-ray-astro/2016-04_IACT_DL3_Meeting/blob/master/presentations/2016-04_IACT_DL3_Meeting_Deil_Gammapy.pdf))
+  * May 2016 - CTA collaboration meeting ([pdf](https://www.cta-observatory.org/indico/contributionDisplay.py?contribId=66&sessionId=10&confId=1046))
+  * Hasn't been announced CTA-PHYS (because we don't have much useful stuff for CTA science simulations yet)
 * This is our first coding sprint (all Gammapy devs and HESS people).
 * https://gammapy.readthedocs.io/en/latest/changelog.html#april-20-2016
 
