@@ -29,6 +29,27 @@ Planning happens here:
 * High-level: https://trello.com/gammapy
 * Detailed: https://github.com/gammapy/gammapy/milestones/PyGamma1
 
+## Status summary
+
+* Gammapy has been under development for the past 2 years. Mostly as a side project without, progress has been slow, but now the project is growing and picking up speed (see [Gammapy on OpenHub](https://www.openhub.net/p/gammapy)).
+* Presented several times in HESS
+  * tbd
+* Presented a few times in CTA
+  * [Kashiwa](https://www.cta-observatory.org/indico/contributionDisplay.py?contribId=66&sessionId=10&confId=1046)
+* This is our first coding sprint (all Gammapy devs and HESS people).
+* We'll do a second [here](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-2)
+* https://gammapy.readthedocs.io/en/latest/changelog.html#april-20-2016
+
+## Next steps 
+
+## What to work on this week?
+
+* ...
+
+# Summary
+
+TODO: write up summary of discussions and work at this coding sprint.
+
 # Logistics
 
 There's some information on busses and accomodations [here](http://gammapy.github.io/PyGamma15/#join).
@@ -47,19 +68,3 @@ TODO: add group photo
 1. Julien Lefaucheur (LUTH, Paris)
 1. Regis Terrier (APC, Paris)
 
-# Introduction
-
-This is a short introduction to Gammapy and some info on status and planning.
-
-## Status / plan
-
-* Gammapy ...
-* https://gammapy.readthedocs.io/en/latest/changelog.html#april-20-2016
-
-## What to work on this week?
-
-* ...
-
-# Summary
-
-TODO: write up summary of discussions and work at this coding sprint.
