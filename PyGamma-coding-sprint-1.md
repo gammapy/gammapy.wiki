@@ -31,9 +31,9 @@ Planning happens here:
 
 ## Status summary
 
-* Gammapy has been under development for the past 2 years. Mostly as a side project without, progress has been slow, but now the project is growing and picking up speed (see [Gammapy on OpenHub](https://www.openhub.net/p/gammapy)).
+* Gammapy has been under development for the past 2 years. Mostly as a side project, progress has been slow, but now the project is growing and picking up speed (see [Gammapy on OpenHub](https://www.openhub.net/p/gammapy)).
 * Presented several times in HESS
-  * tbd
+  * April 2016 Vaxjö Collaboration meeting by Johannes ([pdf](https://hess-confluence.desy.de/confluence/pages/viewpage.action?pageId=17279122&preview=%2F17279122%2F17283509%2Fgammapy_presentation_vaexjoe.pdf))
 * Presented a few times in CTA
   * [Kashiwa](https://www.cta-observatory.org/indico/contributionDisplay.py?contribId=66&sessionId=10&confId=1046)
 * This is our first coding sprint (all Gammapy devs and HESS people).
