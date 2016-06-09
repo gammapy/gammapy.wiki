@@ -75,8 +75,7 @@ If you'd like to stay in the MPIK guest house or have any questions, please emai
 
 
 # Participants
-
-TODO: add group photo
+<img src="https://github.com/gammapy/gammapy/wiki/coding-sprint-1-groupphoto.jpg" width="50%" />
 
 1. Helen Poon (MPIK, Heidelberg)
 1. Lea Jouvin (APC, Paris)
