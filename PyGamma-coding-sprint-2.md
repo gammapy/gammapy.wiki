@@ -29,3 +29,4 @@ Anyone is welcome to join!
 Please add your name here if you're considering joining and would like to be in CC in email communications for this coding sprint.
 
 1. Christoph Deil
+2. Arjun Voruganti
