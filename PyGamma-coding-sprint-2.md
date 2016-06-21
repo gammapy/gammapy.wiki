@@ -31,3 +31,4 @@ Please add your name here if you're considering joining and would like to be in 
 1. Christoph Deil
 2. Arjun Voruganti
 3. Axel Donath
+4. Johannes King
