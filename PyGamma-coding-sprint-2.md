@@ -45,3 +45,4 @@ Please add your name here if you're considering joining and would like to be in 
 4. Johannes King
 5. Nachiketa Chakraborty
 6. Helen Poon
+7. Olga Vorokh
