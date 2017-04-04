@@ -5,12 +5,16 @@ List of Functions needed by fermipy Map class
 
 External Functions
 ******************
-
 * ``wcs_utils.wcs_to_axes``
+    * Create numpy arrays corresponding to WCS axes
 * ``wcs_utils.wcs_to_coords``
+    * Create pixel center coordinates for a 2- or 3-D array
 * ``wcs_utils.create_wcs``
+    * Convenience method for constructing WCS object
 * ``wcs_utils.get_coordsys``
+    * Extract the COORDSYS string from the FITS header
 * ``fits_utils.find_and_read_ebins``
+    * Extract energy binning from an HDUList
 
 Map Methods
 ***********
