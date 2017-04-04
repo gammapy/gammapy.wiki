@@ -64,5 +64,7 @@ Properties
     * Data vector
 3. ``Map.npix``
     * N pixels in each dim (shape)
-4. Skydir of map center
-5. Pixel of map center
+4. ``Map.skydir``
+    * Sky coordinate of map center
+5. ``Map.pix_center``
+    * Pixel coordinate of map center
