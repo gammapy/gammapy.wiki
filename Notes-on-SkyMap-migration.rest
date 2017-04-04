@@ -6,24 +6,39 @@ List of Functions in fermipy Map class
 Methods
 *******
 
-1. Collapse/marginalize dimension
-    * test
-2. Convert flattened index to/from multidimensional indices (xypix_to_ipix, ipix_to_xypix)
-3. Convert map coordinates to pixel coordinates
-4. Retrieve map values at coordinates
-5. Interpolate map values at coordinates
+1. ``Map.sum_over_energy``
+    * Collapse energy dimension
+    * No equivalent in gammapy
+2. ``Map.xypix_to_ipix``
+    * Convert multidimensional indices to flattened indices
+    * No equivalent in gammapy
+2. ``Map.ipix_to_xypix``
+    * Convert flattened index to multidimensional indices
+    * No equivalent in gammapy
+3. ``Map.get_pixel_indices``
+    * Convert map coordinates to pixel coordinates
+4. ``Map.get_map_values``
+    * Retrieve map values at coordinates
+5. ``Map.interpolate``
+    * Interpolate map values at coordinates
 6. Interpolate map values at SkyDIr
 7. ``Map.make_coadd_wcs``
     * Description: Fill a map with the contents of another map
 8. ``Map.create_from_hdu``: 
-    * Description: Create from a FITS HDU
+    * Create from a FITS HDU
+    * maps to ``SkyImage.from_image_hdu``
 9. ``Map.create_from_fits``
-    * Description: Create from a FITS file 
+    * Create from a FITS file 
     * maps to ``SkyImage.read``
-10. ``Map.create``: Create from parameters defining a WCS projection
-11. Retrieve skydir for every pixel
+10. ``Map.create``
+    * Create from parameters defining a WCS projection
+    * maps to ``SkyImage.empty``
+11. ``Map.get_pixel_skydirs``
+    * Retrieve skydir for every pixel
 
-### Properties
+Properties
+**********
+
 1. WCS object
 2. Data vector
 3. N pixels in each dim (shape)
