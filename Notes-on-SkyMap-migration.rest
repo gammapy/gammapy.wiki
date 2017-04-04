@@ -55,8 +55,8 @@ Map Methods
     * Retrieve skydir for every pixel
     * maps to ``SkyImage.coordinates``
 
-Properties
-**********
+Map Properties
+**************
 
 1. ``Map.wcs``
     * WCS object
