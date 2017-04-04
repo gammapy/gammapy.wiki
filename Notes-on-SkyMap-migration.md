@@ -13,7 +13,7 @@ This page is to collect working notes on the fermipy to gammapy SkyMap migration
 10. Create from parameters defining a WCS projection
 11. Retrieve skydir for every pixel
 12. Properties
-WCS object
+a. WCS object
 Data vector
 N pixels in each dim (shape)
 Skydir of map center
