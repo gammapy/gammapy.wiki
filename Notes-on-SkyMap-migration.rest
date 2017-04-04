@@ -1,46 +1,64 @@
 This page is to collect working notes on the fermipy to gammapy SkyMap migration.
 
-List of Functions in fermipy Map class
-======================================
+List of Functions needed by fermipy Map class
+=============================================
 
-Methods
-*******
+External Functions
+******************
 
-1. ``Map.sum_over_energy``
+* ``wcs_utils.wcs_to_axes``
+* ``wcs_utils.wcs_to_coords``
+* ``wcs_utils.create_wcs``
+* ``wcs_utils.get_coordsys``
+* ``fits_utils.find_and_read_ebins``
+
+Map Methods
+***********
+
+* ``Map.sum_over_energy``
     * Collapse energy dimension
     * No equivalent in gammapy
-2. ``Map.xypix_to_ipix``
+* ``Map.xypix_to_ipix``
     * Convert multidimensional indices to flattened indices
     * No equivalent in gammapy
-2. ``Map.ipix_to_xypix``
+* ``Map.ipix_to_xypix``
     * Convert flattened index to multidimensional indices
     * No equivalent in gammapy
-3. ``Map.get_pixel_indices``
+* ``Map.get_pixel_indices``
     * Convert map coordinates to pixel coordinates
-4. ``Map.get_map_values``
+* ``Map.get_map_values``
     * Retrieve map values at coordinates
-5. ``Map.interpolate``
+    * maps to ``SkyImage.lookup``
+* ``Map.interpolate``
     * Interpolate map values at coordinates
-6. Interpolate map values at SkyDIr
-7. ``Map.make_coadd_wcs``
+    * maps to ``SkyImage.lookup``
+* ``Map.interpolate_at_skydir``
+    * Interpolate map values at SkyDir
+    * maps to ``SkyImage.lookup``
+* ``Map.make_coadd_wcs``
     * Description: Fill a map with the contents of another map
-8. ``Map.create_from_hdu``: 
+    * No equivalent in gammapy
+* ``Map.create_from_hdu``: 
     * Create from a FITS HDU
     * maps to ``SkyImage.from_image_hdu``
-9. ``Map.create_from_fits``
+* ``Map.create_from_fits``
     * Create from a FITS file 
     * maps to ``SkyImage.read``
-10. ``Map.create``
+* ``Map.create``
     * Create from parameters defining a WCS projection
     * maps to ``SkyImage.empty``
-11. ``Map.get_pixel_skydirs``
+* ``Map.get_pixel_skydirs``
     * Retrieve skydir for every pixel
+    * maps to ``SkyImage.coordinates``
 
 Properties
 **********
 
-1. WCS object
-2. Data vector
-3. N pixels in each dim (shape)
+1. ``Map.wcs``
+    * WCS object
+2. ``Map.data``
+    * Data vector
+3. ``Map.npix``
+    * N pixels in each dim (shape)
 4. Skydir of map center
 5. Pixel of map center
