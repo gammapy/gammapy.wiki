@@ -11,13 +11,13 @@ This page is to collect working notes on the fermipy to gammapy SkyMap migration
 6. Interpolate map values at SkyDIr
 7. Coadd maps
 8. Create from an HDU
-9. Create from a FITS file
+9. Create from a FITS file `Map.create_from_fits` -> `SkyImage.read`
 10. Create from parameters defining a WCS projection
 11. Retrieve skydir for every pixel
 
 ### Properties
-a. WCS object
-b. Data vector
-c. N pixels in each dim (shape)
-d. Skydir of map center
-e. Pixel of map center
+1. WCS object
+2. Data vector
+3. N pixels in each dim (shape)
+4. Skydir of map center
+5. Pixel of map center
