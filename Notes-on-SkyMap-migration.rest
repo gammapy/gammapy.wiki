@@ -79,12 +79,12 @@ It also gives a list of things to implement, roughly top to bottom is a good ord
 
 Basic idea is to have objects that look like this:
 
-* map:
-  * data -- "pixel data", numpy array or quantity
-  * geometry -- "geometry", can be GeometryWCS or GeometryHPX
-    * wcs
-    * shape (duplicate of data.shape, but it's needed)
-    * if 3d: energy axis
+* map
+    * data -- "pixel data", numpy array or quantity
+    * geometry -- "geometry", can be GeometryWCS or GeometryHPX
+        * wcs
+        * shape (duplicate of data.shape, but it's needed)
+        * if 3d: energy axis
 
 * If an operation needs to access pixel data, it belongs on the map class
 * If an operation needs to only work with wcs or energy axis, it belongs on the geometry class
