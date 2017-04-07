@@ -77,8 +77,19 @@ The goal is to define / agree on the scope, i.e. what gets put on the map classe
 and what is left out, to be handled by higher-level classes that have map data members.
 It also gives a list of things to implement, roughly top to bottom is a good order.
 
-First one needs the corresponding Geometry object that supports serialisation and
+General comments:
+- Methods that create new objects should have a "copy=True" option.
+  So by default, using it is safe, there's no references back to the old object
+  (e.g. numpy array views in crop, cutout, ...).
+  In some cases, for efficiency to avoid copies, algorithms / callers 
+- By default, all methods (even crop, cutout, ...) should return new objects that don't
+  contain reference / views on the old objects (e.g. not a numpy array with a
+  view into the old object) to be safe. They should have a "copy
+- the geometry object doesn't modify / use pixels, it's job is mainly to do
+  coordinate transformations and index / slice computations.
 
+
+First one needs the corresponding Geometry object that supports serialisation and
 - word to pix
 - pix to world
 
