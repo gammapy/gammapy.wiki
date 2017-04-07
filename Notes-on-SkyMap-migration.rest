@@ -68,3 +68,69 @@ Map Properties
     * Sky coordinate of map center
 5. ``Map.pix_center``
     * Pixel coordinate of map center
+
+Functionality of maps
+=====================
+
+This is a (work in progress, probably incomplete) list of functionality the map classes should have.
+The goal is to define / agree on the scope, i.e. what gets put on the map classes,
+and what is left out, to be handled by higher-level classes that have map data members.
+It also gives a list of things to implement, roughly top to bottom is a good order.
+
+First one needs the corresponding Geometry object that supports serialisation and
+- word to pix
+- pix to world
+
+Creating maps:
+- Create new according to some geometry spec (spatial & energy)
+- Copy or empty_like
+- Serialise = I/O (only to FITS)
+  - to_hdu / from_hdu or to_hdulist / from_hdulist
+  - read / write is a wrapper
+- There should be a registry of known maps formats and factory function to read them without knowing / having to import the right maps class.
+
+Maps properties / conveniences:
+- TODO: define data members
+- `maps.axes` -- named axes "energy", "lon", "lat"
+- repr
+
+Slices (i.e. views or copies that contain parts of the pixels,
+but no changes in pixel values):
+- slice in energy (numpy array slice and energy axis is modified)
+- slice in space (numpy array slice and spatial WCS is modified)
+- rebin (combine N adjacent pixels or split pixel into N parts and adjust WCS)
+- projection (sum along one or several axes, e.g. in energy)
+
+- Lookup (no interpolation, just pixel value)
+- Fill (from simple objects like numpy arrays or SkyCoord, but also event list)
+
+- masks -> mostly handled outside the map classes, as separate maps. There can be some helpers to work with binary 0/1 masks or np.nan as masked pixels.
+- regions -> minimum is region to mask function, can have more region-based things
+- smooth in spatial dimension (because it's so common, a convenience helper.)
+
+Getting harder:
+- interpolate in energy (extrapolate would be nice to have in some cases)
+- integrate in energy (different methods?)
+- interpolate in spatial part
+
+- coadd (TODO: fully understand / document what this is: resampling=reprojection, followed by add)
+
+Hard parts needed for model evaluation (handled completely outside the maps classes? or partly / fully on maps methods?)
+- Flux model evaluation (integration over pixels in energy / spatial?)
+- Apply PSF
+- Apply EDISP 
+- Npred evaluation
+
+Visualisation
+- Quick look plot using matplotlib
+
+To be discussed:
+- what kinds of axes do we support? Only energy, lon, lat, or arbitrary other axes as well?
+- use Table or only BinTable when implementing maps? (when reading to Table, the full FITS Header is lost, is that acceptable?). Related question: Commit to FITS only for serialisation?
+- add arithmetic on `maps`? or let users just do that on `maps.data`
+- units and quantities? Should `maps.data` always be a Numpy array or Quantity object, or are both allowed?
+
+Examples we can look at:
+- http://astropy.readthedocs.io/en/latest/nddata/index.html
+- http://spectral-cube.readthedocs.io/en/latest/
+- http://xarray.pydata.org/en/stable/
