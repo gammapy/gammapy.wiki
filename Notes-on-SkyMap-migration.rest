@@ -155,3 +155,8 @@ Examples we can look at:
 - http://astropy.readthedocs.io/en/latest/nddata/index.html
 - http://spectral-cube.readthedocs.io/en/latest/
 - http://xarray.pydata.org/en/stable/
+
+API proposal
+============
+
+hello!
