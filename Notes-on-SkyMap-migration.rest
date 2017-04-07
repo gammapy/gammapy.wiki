@@ -78,6 +78,7 @@ and what is left out, to be handled by higher-level classes that have map data m
 It also gives a list of things to implement, roughly top to bottom is a good order.
 
 General comments:
+
 - Methods that create new objects should have a "copy=True" option.
   So by default, using it is safe, there's no references back to the old object
   (e.g. numpy array views in crop, cutout, ...).
@@ -154,3 +155,8 @@ Examples we can look at:
 - http://astropy.readthedocs.io/en/latest/nddata/index.html
 - http://spectral-cube.readthedocs.io/en/latest/
 - http://xarray.pydata.org/en/stable/
+
+API proposal
+------------
+
+tbd
