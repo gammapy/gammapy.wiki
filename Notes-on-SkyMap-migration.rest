@@ -77,6 +77,20 @@ The goal is to define / agree on the scope, i.e. what gets put on the map classe
 and what is left out, to be handled by higher-level classes that have map data members.
 It also gives a list of things to implement, roughly top to bottom is a good order.
 
+Basic idea is to have objects that look like this:
+
+* map:
+  * data -- "pixel data", numpy array or quantity
+  * geometry -- "geometry", can be GeometryWCS or GeometryHPX
+    * wcs
+    * shape (duplicate of data.shape, but it's needed)
+    * if 3d: energy axis
+
+* If an operation needs to access pixel data, it belongs on the map class
+* If an operation needs to only work with wcs or energy axis, it belongs on the geometry class
+* Many methods work with indices and slices, and computing those is done by the geometry objects as a separate step.
+  We have a "Coord" helper class to hold pixel or world coordinates (use SkyCoord, PixCoord for 2d)
+
 General comments:
 
 - Methods that create new objects should have a "copy=True" option.
