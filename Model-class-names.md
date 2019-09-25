@@ -1,6 +1,8 @@
 - Christoph, Axel, Régis (Gammapy lead devs)
 - Sep 24, 2019
 
+## Introduction
+
 This is a proposal to rename the Gammapy model classes to something better and more consistent.
 Recently we introduced gammapy.modeling and already previously had some discussions on model names (see [PIG 16](https://docs.gammapy.org/dev/development/pigs/pig-016.html#introduce-gammapy-modeling)).
 
