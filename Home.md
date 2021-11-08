@@ -12,10 +12,21 @@ Gammapy development mostly happens via Github [issues](https://github.com/gammap
 
 ## Meetings
 
+### Gammapy developer calls. 
+* Each Friday 2pm (European time)
+* [2021 meetings](https://github.com/gammapy/gammapy-meetings/tree/master/dev-meetings/2021)
+* [2020 meetings](https://github.com/gammapy/gammapy-meetings/tree/master/dev-meetings/2020)
+* [2019 meetings](https://github.com/gammapy/gammapy-meetings/tree/master/dev-meetings/2019)
+
+### Gammapy coding sprints & co-working weeks
+* [List of former coding sprints](https://github.com/gammapy/gammapy-meetings/tree/master/coding-sprints)
+
+### Gammapy User calls
+* [List of former user calls](https://github.com/gammapy/gammapy-meetings/tree/master/user-meetings)
+
+### PyGamma and other workshops
 * 2015-11 - PyGamma15 workshop @ Heidelberg ([webpage](http://gammapy.github.io/PyGamma15/))
 * 2016-04 - IACT DL3 meeting @ Meudon ([webpage](https://github.com/open-gamma-ray-astro/2016-04_IACT_DL3_Meeting))
-* 2016-06 - PyGamma coding sprint 1 @ Heidelberg ([wiki page](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-1))
-* 2016-07 - PyGamma coding sprint 2 @ Heidelberg ([wiki page](https://github.com/gammapy/gammapy/wiki/PyGamma-coding-sprint-2))
 
 ## GSoC
 
