@@ -26,6 +26,9 @@ https://docs.gammapy.org/dev/
   * [Accessing the flux points table](#accessing-the-flux-points-table)
   * [Changing upper limits threshold](#changing-upper-limits-threshold)
   * [Working with lightcurves](#working-with-lightcurves)
+- [IRF API](#irfs)
+  * [Initialisation](#initialisation)
+  * [Data access](#data-access)
 
 # Datastore and data handling
 
@@ -221,4 +224,44 @@ To plot the light curve, you can still use:
 But if you have more than one energy bin in your light curve you will have to specify this has to be plotted vs time:
 ```diff
 + lc.plot(axis_name="time")
+```
+
+# IRFs
+The IRF API has been refactored with a few relevant changes:
+
+## Initialisation
+All IRF classes will take a list of `MapAxis` instead of the individual ones:
+
+```diff
+aeff = EffectiveArea2D( 
++    axes=[energy_axis_true, offset_axis],
+    data=data,
+    meta=None,
+    interp_kwargs=None,
+)
+```
+
+Instead of:
+```diff
+aeff = EffectiveArea2D( 
+-    energy_axis_true=energy_axis_true,
+-    offset_axis=offset_axis,
+    data=data,
+    meta=None,
+    interp_kwargs=None,
+)
+```
+## Data access
+For Gammapy v0.19 the `NDDataArray` has been removed and the data is directly exposed as an `numpy.ndarray` and `Quantity` objects:
+
+```diff
++print(np.max(aeff.data))
++print(np.max(aeff.quantity))
+```
+
+Instead of:
+```diff
+-print(np.max(aeff.data.data.value))
+-print(np.max(aeff.data.data))
+)
 ```
