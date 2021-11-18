@@ -29,6 +29,7 @@ https://docs.gammapy.org/dev/
 - [IRF API](#irfs)
   * [Initialisation](#initialisation)
   * [Data access](#data-access)
+- [Map API](#map-api)
 
 # Datastore and data handling
 
@@ -264,4 +265,17 @@ Instead of:
 -print(np.max(aeff.data.data.value))
 -print(np.max(aeff.data.data))
 )
+```
+
+## Map API
+The `WcsNDMap.plot` method will return only a single `Axes` object instead of a `(fig, ax, cbar)` tuple. In case you need axes to the figure and colorbar instance (but only then), you can use:
+```diff
++ax = m.plot()
++fig = ax.figure
++cbar = ax.images[-1].colorbar
+```
+
+Instead of:
+```diff
+-fig, ax, cbar = m.plot()
 ```
