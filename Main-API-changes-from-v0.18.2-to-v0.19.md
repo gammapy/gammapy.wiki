@@ -118,7 +118,7 @@ If you work with a spectrum:
 
 ## Creating and running a `Fit` object
 
-To provide a consistent and configurable interface, we changed the way `Fit` objects are created and run. Now all topions are passed on `__init__` and the relevant datasets are passed when calling `.run()`. See this scheme used in various tutorials: [analysis 2](https://docs.gammapy.org/dev/tutorials/starting/analysis_2.html#Fit-the-model), [spectral analysis](https://docs.gammapy.org/dev/tutorials/analysis/1D/extended_source_spectral_analysis.html#Create-the-makers)
+To provide a consistent and configurable interface, we changed the way `Fit` objects are created and run. Now all options are passed on `__init__` and the relevant datasets are passed when calling `.run()`. See this scheme used in various tutorials: [analysis 2](https://docs.gammapy.org/dev/tutorials/starting/analysis_2.html#Fit-the-model), [spectral analysis](https://docs.gammapy.org/dev/tutorials/analysis/1D/extended_source_spectral_analysis.html#Create-the-makers)
 
 In v0.19, to perform a fit and check results, do:
 ```diff
@@ -147,8 +147,8 @@ It is no longer the case. Gammapy now uses a unified internal format based on `M
 The new `FluxPoints` and `FluxMaps` classes allow you to directly access different SED flux types without converting the flux object to a different sed type. 
 
 ```diff
-+ flux_point.dnde.data
-+ flux_point.e2dnde.data
++ flux_point.dnde.quantity
++ flux_point.e2dnde.quantity
 ```
 instead of:
 ```diff
@@ -164,7 +164,7 @@ Plotting different flux quantities is possible without changing the `FluxPoints`
 
 ```diff
 + ax = flux_point.plot(sed_type="e2dnde")
-+ spectral_model.plot(energy_bounds=[01, 10]*u.TeV, ax=ax, sed_type="e2dnde")
++ spectral_model.plot(energy_bounds=[01, 10] * u.TeV, ax=ax, sed_type="e2dnde")
 ```
  instead of:
 
@@ -181,14 +181,14 @@ The same is true for `FluxMaps` except that you directly plot the map object:
 
 - Since they are now stored as `Map` objects, it is necessary to create the flux points table. It is done the following way:
 ```diff
-+ table = flux_point.to_table(sed_type="dnde", formatted=True)          # in dnde
-+ table = flux_point.to_table(sed_type="flux", formatted=True)            # in flux
++ table = flux_points.to_table(sed_type="dnde", formatted=True, format="gadf-sed")          # in dnde
++ table = flux_points.to_table(sed_type="flux", formatted=True, format="gadf-sed")          # in flux
 ```
 
 instead of:
 ```diff
-- flux_point.table_formatted                                 # in dnde
-- flux_point.to_sed_type("flux").table                       # in flux
+- flux_points.table_formatted                                 # in dnde
+- flux_points.to_sed_type("flux").table                       # in flux
 ```
 
 ## Changing upper limits threshold
@@ -202,11 +202,15 @@ It is now no longer needed to set the `is_ul` entry, but it set by default to `T
 If you want to change that you can do:
 ```diff
 + flux_points.meta["sqrt_ts_threshold_ul"] = 3
+
+# OR
+
++ flux_points.is_ul = flux_points.ts < 4
 ```
 
 ## Working with lightcurves
 
-Lightcurves are now also contained in a `FluxPoints` object. This allows to easily store multiple energies in a single object. This also allows to keep track of the times in a regular `FluxPoints` in a natural manner.
+Lightcurves are now also contained in a `FluxPoints` object. This allows to easily store multiple energy bands in a single object. This also allows to keep track of the times in a regular `FluxPoints` object in a natural manner.
 
 If you run the `LightCurveEstimator`, you will obtain the `lc` object which you can explore this way:
 ```diff
@@ -268,7 +272,7 @@ Instead of:
 ```
 
 ## Map API
-The `WcsNDMap.plot` method will return only a single `Axes` object instead of a `(fig, ax, cbar)` tuple. In case you need axes to the figure and colorbar instance (but only then), you can use:
+The `WcsNDMap.plot` method will return only a single `Axes` object instead of a `(fig, ax, cbar)` tuple. In case you still need access to the figure and colorbar instance (but only then), you can use:
 ```diff
 +ax = m.plot()
 +fig = ax.figure
