@@ -26,6 +26,7 @@ https://docs.gammapy.org/dev/
   * [Accessing the flux points table](#accessing-the-flux-points-table)
   * [Changing upper limits threshold](#changing-upper-limits-threshold)
   * [Working with lightcurves](#working-with-lightcurves)
+  * [Working with ExcessProfileEstimator](#working-with-ExcessProfileEstimator)
 - [IRF API](#irfs)
   * [Initialisation](#initialisation)
   * [Data access](#data-access)
@@ -250,7 +251,7 @@ But if you have more than one energy bin in your light curve you will have to sp
 + lc.plot(axis_name="time")
 ```
 
-## Working with `ExcessProfileEstimator`
+## Working with ExcessProfileEstimator
 
 The `ExcessProfileEstimator` has been replaced by the `FluxProfileEstimator`
 
