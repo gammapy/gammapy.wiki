@@ -139,8 +139,12 @@ instead of:
 
 # Estimators and the FluxPoints API
 
-The API for `FluxPoints` has been deeply restructured. It used to depend on an `astropy.Table` object with different possible structures. This was not ideal because the table used to depend on the spectral type (`dnde`, `flux` etc) and was not consistent with e.g. the way lightcurve are stored. 
+The API for the classes in `gammapy.estimators` has been restructured.
+
+`FluxPoints`, the return type for `FluxPointsEstimators` has been deeply restructured. It used to depend on an `astropy.Table` object with different possible structures. This was not ideal because the table used to depend on the spectral type (`dnde`, `flux` etc) and was not consistent with e.g. the way lightcurve are stored. 
 It is no longer the case. Gammapy now uses a unified internal format based on `Map` objects. This way one can store flux maps produced by `TSMapEstimator` and regular flux points in a consistent API scheme, the main difference lying in the `Geom` object used: `WcsGeom` for maps or `RegionGeom` for spectral flux points or lightcurves. This allows a more uniform handling, independent of the serialization data format.
+
+`TsMapEstimator`, `ExcessMapEstimator` and `ASmoothMapEstimator` now return `FluxMaps` instead of a dictionary of maps.
 
 ## Accessing different flux quantities
 
@@ -176,6 +180,21 @@ The same is true for `FluxMaps` except that you directly plot the map object:
 # or equivalently
 + flux_map["e2dnde"].plot()
 ```
+
+Since the `ExcessMapEstimator` returns `FluxMaps`, adapt as
+```diff
+- result_estimator['excess'].plot()
++ result_estimator.npred_excess.plot()
+# similarly 
+- result_estimator['ul']
++ result_estimator.dnde_ul
+```
+
+To save maps, simply
+```diff
++ result_estimator.write()
+```
+instead of saving each map individually
 
 ## Accessing the flux points table
 
@@ -230,6 +249,10 @@ But if you have more than one energy bin in your light curve you will have to sp
 ```diff
 + lc.plot(axis_name="time")
 ```
+
+## Working with `ExcessProfileEstimator`
+
+The `ExcessProfileEstimator` has been replaced by the `FluxProfileEstimator`
 
 # IRFs
 The IRF API has been refactored with a few relevant changes:
