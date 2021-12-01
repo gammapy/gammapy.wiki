@@ -188,7 +188,7 @@ Since the `ExcessMapEstimator` returns `FluxMaps`, adapt as
 + result_estimator.npred_excess.plot()
 # similarly 
 - result_estimator['ul']
-+ result_estimator.dnde_ul
++ result_estimator.npred_excess_ul
 ```
 
 To save maps, simply
@@ -210,6 +210,24 @@ instead of:
 - flux_points.table_formatted                                 # in dnde
 - flux_points.to_sed_type("flux").table                       # in flux
 ```
+
+## Stacking flux points / unique energy definition
+In Gammapy v0.19 the `FluxPoints.stack()` method was removed. It is now recommended to handle flux points independently for SED fits:
+
+```diff
++ datasets = Datasets()
++ for name, fp in zip(["3fhl", "hess", "magic"], [fp_3fhl, fp_hess, fp_magic]):
++    d = FluxPointsDataset(data=fp, name=name)
++    datasets.append(d)
++ result = fit.run(datasets=datasets)
+```
+Instead of:
+```diff
+- flux_points = FluxPoints.stack([fp_3fhl, fp_hess, fp_magic])
+- dataset = FluxPointsDataset(data=flux_points)
+- fit = Fit(datasets=[dataset])
+```
+This is demonstrated in https://docs.gammapy.org/0.19/tutorials/analysis/1D/sed_fitting.html. In addition `FluxPoints` now requires that the energy definition is unique, this means flux points cannot be overlapping nor have multiple entries for the same energy. Instead they should be handled independently with multiple `FluxPointsDatasets` as shown above.
 
 ## Changing upper limits threshold
 
