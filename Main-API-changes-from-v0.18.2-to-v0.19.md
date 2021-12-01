@@ -24,6 +24,7 @@ https://docs.gammapy.org/dev/
     + [Flux points](#flux-points)
     + [Flux maps](#flux-maps)
   * [Accessing the flux points table](#accessing-the-flux-points-table)
+  * [Stacking flux points / unique energy definition](#stacking-flux-points-/-unique-energy-definition)
   * [Changing upper limits threshold](#changing-upper-limits-threshold)
   * [Working with lightcurves](#working-with-lightcurves)
   * [Working with ExcessProfileEstimator](#working-with-ExcessProfileEstimator)
