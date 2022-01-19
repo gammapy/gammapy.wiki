@@ -139,6 +139,10 @@ instead of:
 - result.parameters.to_table()
 ```
 
+## Working with compound spectral models
+
+For working with compound models, a slight fix is required. See: https://github.com/gammapy/gammapy/discussions/3705
+
 # Estimators and the FluxPoints API
 
 The API for the classes in `gammapy.estimators` has been restructured.
@@ -172,8 +176,8 @@ Plotting different flux quantities is possible without changing the `FluxPoints`
 + ax = flux_point.plot(sed_type="e2dnde")
 + spectral_model.plot(energy_bounds=[01, 10] * u.TeV, ax=ax, sed_type="e2dnde")
 ```
- instead of:
-
+ 
+Note that `plot` now takes `energy_bounds` instead of `energy_range`
 ### Flux maps
 
 The same is true for `FluxMaps` except that you directly plot the map object:
@@ -328,7 +332,19 @@ Instead of:
 )
 ```
 
-## Map API
+To compute the irfs at a particle value, simply call `evaluate` which returns a numpy array
+
+```diff
++ aeff.evaluate(offset=0.5*u.deg)
+```
+
+instead of 
+```diff
+- aeff.to_effective_area_table(offset=0.5*u.deg)
+```
+
+
+# Map API
 The `WcsNDMap.plot` method will return only a single `Axes` object instead of a `(fig, ax, cbar)` tuple. In case you still need access to the figure and colorbar instance (but only then), you can use:
 ```diff
 +ax = m.plot()
