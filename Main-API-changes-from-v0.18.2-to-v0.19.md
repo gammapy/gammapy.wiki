@@ -221,7 +221,7 @@ Earlier FluxPoints was a simple wrapper around an `astropy.table.Table`, so, cre
 
 Now, you must 
 ```diff
-- flux_points = FluxPoints.from_table(table) 
++ flux_points = FluxPoints.from_table(table) 
 ```
 
 
