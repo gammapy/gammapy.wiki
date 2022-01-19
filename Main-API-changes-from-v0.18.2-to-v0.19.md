@@ -212,6 +212,20 @@ instead of:
 - flux_points.to_sed_type("flux").table                       # in flux
 ```
 
+## Creating FluxPoints from a Table
+
+Earlier FluxPoints was a simple wrapper around an `astropy.table.Table`, so, creating from a table was 
+```diff
+- flux_points = FluxPoints(table) 
+```
+
+Now, you must 
+```diff
+- flux_points = FluxPoints.from_table(table) 
+```
+
+
+
 ## Stacking flux points / unique energy definition
 In Gammapy v0.19 the `FluxPoints.stack()` method was removed. It is now recommended to handle flux points independently for SED fits:
 
