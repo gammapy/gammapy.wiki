@@ -5,3 +5,5 @@ If you have a local clone of this repository and want to keep your local branch 
     # you can stop here if you don't use your local "master"/"main" branch
     git branch -m master main
     git branch -u origin/main main
+
+Then change the `master` branch name on your fork to `main` via the GitHub web interface.
