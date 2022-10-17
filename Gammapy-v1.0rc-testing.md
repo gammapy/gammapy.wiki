@@ -7,6 +7,7 @@ If you successfully install and test a release candidate, please add your name t
 | Name (real or Github)         | RC# | Python version(s) | OS                | Issue(s)          |
 |-------------------------------|-----|-------------------|-------------------|-------------------|
 | Axel Donath                   | 1   | 3.9               |                   |                   |
+| Régis Terrier                 | 1   | 3.9               | MacOS (10.13)     | None              |
 
 
 ## Failures
