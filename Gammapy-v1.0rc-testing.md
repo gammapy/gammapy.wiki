@@ -4,11 +4,11 @@ If you successfully install and test a release candidate, please add your name t
 
 ## Successes
 
-| Name (real or Github)         | RC# | Python version(s) | OS                | Issue(s)          |
+| Name (real or Github)         | RC# | Python version(s) | OS                | Issue(s)          | 
 |-------------------------------|-----|-------------------|-------------------|-------------------|
 | Axel Donath                   | 1   | 3.9               |                   |                   |
 | Régis Terrier                 | 1   | 3.9               | MacOS (10.13)     | None              |
-
+| Luca Giunti                   | 1   | 3.9               | Ubuntu Linux (21.10)     | None              |
 
 ## Failures
 
