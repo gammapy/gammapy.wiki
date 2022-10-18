@@ -10,6 +10,7 @@ If you successfully install and test a release candidate, please add your name t
 | Régis Terrier                 | 1   | 3.9               | MacOS (10.13)     | None              |
 | Luca Giunti                   | 1   | 3.9               | Ubuntu Linux (21.10)     | None              |
 | Régis Terrier                 | 1   | 3.9 & 3.10        | RH       Linux    | None              |
+| Atreyee Sinha                 | 1   | 3.9.              | MacOS (12.1.1)    | None              |
 
 ## Failures
 
