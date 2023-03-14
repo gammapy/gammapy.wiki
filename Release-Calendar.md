@@ -2,6 +2,7 @@ The general scheme for Gammapy's releases is detailed in [PIG23](https://github.
 
 | Event                  | Scheduled Date | Actual Date |
 |------------------------|----------------|-------------|
+| v1.0.1 Release         |         –-     | 2023-03-14  |
 | v1.0 Release           | 2022-10-07     | 2022-11-10  |
 | v1.0 Release Candidate | 2022-09-24     | 2022-10-14  |
 | v1.0 Feature Freeze    | 2022-09-16     | 2022-10-07  |
