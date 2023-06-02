@@ -1,1 +1,14 @@
-Reporting on v1.1rc1
+# Reporting of v1.1 Release Candidate
+
+If you successfully install and test a release candidate, please add your name to the Success table. If you have a problem, use the Failures table, report it in the [Gammapy bug tracker](https://github.com/gammapy/gammapy/issues), and add the issue number(s) in the "Issue" column. You can get the info on the system / Python version from `gammapy info`.
+
+## Successes
+
+| Name (real or Github)         | RC# | Python version(s) | OS                | Issue(s)          | 
+|-------------------------------|-----|-------------------|-------------------|-------------------|
+| Régis Terrier                 | 1   | 3.9               | MacOS (13.3)     | None              |
+
+## Failures
+
+| Name (real or Github)         | RC# | Python version(s) | OS                | Issue(s)          |
+|-------------------------------|-----|-------------------|-------------------|-------------------|
