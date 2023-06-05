@@ -9,6 +9,7 @@ This release comes with a prototype backend for multiprocessing using ray. You c
 | Name (real or Github)         | RC# | Python version(s) | OS                | Issue(s)          | 
 |-------------------------------|-----|-------------------|-------------------|-------------------|
 | Régis Terrier                 | 1   | 3.9               | MacOS (13.3)      | None              |
+| Kirsty Feijen                 | 1   | 3.9               | Ubuntu (22.04.2)  | None              |
 
 ## Failures
 
