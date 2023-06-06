@@ -15,4 +15,4 @@ This release comes with a prototype backend for multiprocessing using ray. You c
 
 | Name (real or Github)         | RC# | Python version(s) | OS                | Issue(s)          |
 |-------------------------------|-----|-------------------|-------------------|-------------------|
-|                               |     |                   |                   |                   |
+|  Atreyee Sinha                | 1   | 3.9               | MacOS (12.2)      | Mamba environment not resolved after hours                  |
