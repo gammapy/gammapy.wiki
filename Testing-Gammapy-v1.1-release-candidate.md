@@ -10,6 +10,7 @@ This release comes with a prototype backend for multiprocessing using ray. You c
 |-------------------------------|-----|-------------------|-------------------|-------------------|
 | Régis Terrier                 | 1   | 3.9               | MacOS (13.3)      | None              |
 | Kirsty Feijen                 | 1   | 3.9               | Ubuntu (22.04.2)  | None              |
+| Axel Donath                   | 1   | 3.9.16            | MacOS (11.6) M1   | None              |
 
 ## Failures
 
