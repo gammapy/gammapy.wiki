@@ -13,3 +13,7 @@
 |------|---|----|---------------|-------|
 |      |   |    |               |       |
 
+## Notes
+
+- Pinned dependencies versions
+   - Change to astropy=6.1? 
