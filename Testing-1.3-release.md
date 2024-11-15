@@ -5,6 +5,7 @@
 | Name | rc| OS | python version| issue |
 |------|---|----|---------------|-------|
 | registerrier | 1.3rc1  | osx 14.2  |  3.11  |  none   |
+| Kirsty Feijen | 1.3rc1  | Ubuntu 22.04.5 LTS  |  3.11.10  |  none   |
 
 ## Failures
 
