@@ -18,3 +18,13 @@
 
 - Pinned dependencies versions
    - Change to astropy=6.1? 
+- There is an issue currently with a circular import when reading a Map. I don't know why this is not spotted by CI...
+```
+from gammapy.maps import Map
+map_ = Map.read("$GAMMAPY_DATA/cta-1dc-gc/cta-1dc-gc.fits.gz")
+```
+fails with:
+```
+
+ImportError: cannot import name 'FoVAlignment' from partially initialized module 'gammapy.irf' (most likely due to a circular import
+```
