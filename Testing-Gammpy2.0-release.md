@@ -2,9 +2,9 @@
 
 ## Successes
 
-| Name | rc| OS | python version| issue |
-|------|---|----|---------------|-------|
-|      | 1 |    |               |       |
+| Name           | rc|      OS         | python version| issue |
+|----------------|---|-----------------|---------------|-------|
+| Atreyee Sinha  | 1 | MacOS 15.3.1    |   3.13.5      |  None |
 
 
 ## Failures
