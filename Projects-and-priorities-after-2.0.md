@@ -23,6 +23,9 @@
 
 ### Important - not so urgent
 
+- Model refactoring
+  - [PIG 29: A generalised sky model](https://github.com/gammapy/gammapy/pull/5668)
+  - Refactor MapEvaluator - Create NPredModel
 - Systematic uncertainty models
   - [[PIG] Systematics Modifier API](https://github.com/gammapy/gammapy/pull/5947)
 - Penalties and priors
