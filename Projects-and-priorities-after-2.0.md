@@ -26,6 +26,8 @@
 - Model refactoring
   - [PIG 29: A generalised sky model](https://github.com/gammapy/gammapy/pull/5668)
   - Refactor MapEvaluator - Create NPredModel
+  - Adapt to array API and JAX: 
+     - [Remove operations with quantity in gammapy.maps](https://github.com/gammapy/gammapy/pull/5278)
 - Systematic uncertainty models
   - [[PIG] Systematics Modifier API](https://github.com/gammapy/gammapy/pull/5947)
 - Penalties and priors
