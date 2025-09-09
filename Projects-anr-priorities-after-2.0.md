@@ -6,6 +6,10 @@
 - [Implementing Bayesian frameworks in GP](https://github.com/orgs/gammapy/projects/26)
   - Finish up documentation on existing features : 2.1
   - Implement additional functionalities e.g. [Bayesian Model selection](https://github.com/gammapy/gammapy/issues/6019): 2.1
+- Sensitivity estimation
+  - [Adapt SensitivityEstimator to support MapDataset and joint datasets](https://github.com/gammapy/gammapy/issues/4712): 2.1
+  - [Generic sensitivity estimation](https://github.com/gammapy/gammapy/issues/4576)
+  - [Task list for Sensitivity estimations](https://github.com/gammapy/gammapy/issues/5344): 2.1
 
 ## New projects
 
@@ -18,7 +22,7 @@
 
 ### Important - not so urgent
 
-- Geometry based fitting: perform 
+- Geometry based fitting 
   - [Adding a forward folding estimator for estimating spectral profiles](https://github.com/gammapy/gammapy/issues/5732)
   - [ResolvedEstimator to fit models on datasets in bins defined by an axis.](https://github.com/gammapy/gammapy/pull/5444)
   - [Introduction of the FitResults container class for lists of FitResult objects and axes](https://github.com/gammapy/gammapy/pull/5443)
