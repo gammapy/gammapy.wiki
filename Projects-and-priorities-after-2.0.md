@@ -37,7 +37,7 @@
   - [Adding a forward folding estimator for estimating spectral profiles](https://github.com/gammapy/gammapy/issues/5732)
   - [ResolvedEstimator to fit models on datasets in bins defined by an axis.](https://github.com/gammapy/gammapy/pull/5444)
   - [Introduction of the FitResults container class for lists of FitResult objects and axes](https://github.com/gammapy/gammapy/pull/5443)
--Unbinned analysis:
+- Unbinned analysis:
   - [PIG 25 - Unbinned analysis](https://github.com/gammapy/gammapy/pull/4253)
   - [1st implementation of the `EventDataset`](https://github.com/gammapy/gammapy/pull/5677)
 - [Dark Matter utilities](https://github.com/orgs/gammapy/projects/29)
