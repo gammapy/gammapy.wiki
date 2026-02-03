@@ -43,3 +43,8 @@ Write Converters, schemas and associated tests for `MapAxis`, `MapAxes`.
 * Write Converters, schemas and associated tests for `MapDataset` classes.
 * Write Converters, schemas and associated tests for `Datasets` class.
 * Finally, addition of converters for `Model` objects could be explored.
+
+
+### Notes
+
+Contributors are encouraged to get in contact early with the mentors from the gammapy project, especially to discuss the project.
