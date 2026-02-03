@@ -44,6 +44,13 @@ Write Converters, schemas and associated tests for `MapAxis`, `MapAxes`.
 * Write Converters, schemas and associated tests for `Datasets` class.
 * Finally, addition of converters for `Model` objects could be explored.
 
+## AI guidelines
+
+We recognise that artificial intelligence (AI) is a modern tool in many aspects of the world and acknowledge its wide use within software development.
+
+Any use of AI tools should be disclosed through out the project either for the contributor application or code creation. Of course it is of upmost importance that you understand the output of any AI tool, especially each part of the code produced. 
+
+We advise you to look over the guidelines for this year GSoC found [here](https://docs.google.com/document/d/1t9GcIBnNXPNO6klRQvU8pL8-uV6afzLo6JUAM299suA/edit?tab=t.0#heading=h.tgbr0z4x9eg5).
 
 ### Notes
 
