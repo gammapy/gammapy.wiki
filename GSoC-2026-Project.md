@@ -8,11 +8,21 @@ Gammapy will participate as a sub-organization of [NumFOCUS](http://numfocus.org
 
 ## A note to potential candidates
 
-It is strongly advised that you get in touch early before making any PRs so we can guide you on a good place to begin.
+Several people have expressed interest in our GSoC project, though only one candidate will ultimately be selected by the GSoC committee.
 
-In general, the development of our code is decided by our lead developers. Contributions usually follow a proposal or user suggestions from Slack or GitHub (through the issues functionality). Once approved, an issue is opened and a PR can be submitted. Therefore, new contributors are asked to discuss ideas with the developers (via GitHub, Slack, email), review the [developer guide]((https://docs.gammapy.org/2.0.1/development/index.html)), and follow our coding standards and style closely. 
+We encourage candidates to make a first contribution. To do so:
+- Engage in preliminary discussions with the mentors, on slack or via GitHub issues
+- Familiarise yourself with the [Developer Guide](https://docs.gammapy.org/2.0.1/development/index.html) to make sure PRs comply with our coding standards and style
+- Comment on an issue (ideally labeled package-novice) to express your interest, and propose an approach.
+We discourage direct PR submission. If you want to propose new ideas, create an issue to discuss them first.
 
+AI-assisted contributions are acceptable, provided that:
+- you carefully verified the code and are able to discuss it
+- all development guidelines are observed (e.g., pre-commit checks, docstrings style,  etc).
 
+You will have to submit a proposal to GSoC 2026. We have drafted the contours of a contribution below. You can ask mentors for clarification or guidance in the process.
+
+- Note: you can ask for access to gammapy's slack channel, see https://gammapy.org/contact.html 
 
 # Serialisation of Map and Model classes into ASDF format
 
