@@ -6,6 +6,14 @@ We offer one project for the GSoC 2026.
 
 Gammapy will participate as a sub-organization of [NumFOCUS](http://numfocus.org/) for the [Google Summer of Code 2026](https://summerofcode.withgoogle.com/). 
 
+## A note to potential candidates
+
+It is strongly advised that you get in touch early before making any PRs so we can guide you on a good place to begin.
+
+In general, the development of our code is decided by our lead developers. Contributions usually follow a proposal or user suggestions from Slack or GitHub (through the issues functionality). Once approved, an issue is opened and a PR can be submitted. Therefore, new contributors are asked to discuss ideas with the developers (via GitHub, Slack, email), review the [developer guide]((https://docs.gammapy.org/2.0.1/development/index.html)), and follow our coding standards and style closely. 
+
+
+
 # Serialisation of Map and Model classes into ASDF format
 
 ## Project description
