@@ -1,6 +1,9 @@
 The general scheme for Gammapy's releases is detailed in [PIG23](https://github.com/gammapy/gammapy/blob/main/docs/development/pigs/pig-023.rst) - this calendar has the planned dates for the next few upcoming milestones and releases in reverse chronological order.
 
 | Event                  | Scheduled Date | Actual Date |
+| v2.1 Release           | TODO           | TODO        |
+| v2.1 Release Candidate |       TODO     | TODO        |
+| v2.1 Feature Freeze    |    --          | 2026-03-23  |
 |------------------------|----------------|-------------|
 | v2.0.1 Release         | 2025-12-15     | 2025-12-16  |
 | v2.0.1 RC              | 2025-12-15     | 2025-12-15  |
