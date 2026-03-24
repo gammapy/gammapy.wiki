@@ -32,7 +32,7 @@ With the addition of FitStatistic, we introduced a registry for the stat functio
 
 ## Example
 
-### Example 1D MapEvluator
+### Example 1D MapEvaluator
 
 ```
 
