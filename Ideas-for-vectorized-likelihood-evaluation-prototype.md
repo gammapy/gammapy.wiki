@@ -1,3 +1,5 @@
+Discussion with @lgreaux
+
 ## Uses cases
 
 - In general, allow for vectorized sampler evaluation for performances
@@ -28,4 +30,10 @@ With the addition of FitStatistic, we introduced a registry for the stat functio
 - How to perform parameter attribution to model.evaluate calls? Can we have Parameter objects containing vector of values?Or a mapping between Parameters and arrays of values?
 
 
- 
+## Example
+
+### Example 1D MapEvluator
+
+```
+
+``` 
