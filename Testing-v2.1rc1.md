@@ -8,6 +8,7 @@
 | Kirsty Feijen    | 1 | Ubuntu 24.04.4  |   3.13.12      |        |
 | Daniel Morcuende | 1 | AlmaLinux 9.7   |   3.13.12      | No issues using `gammapy-2.1rc1-environment.yml` with conda/mamba|
 | Daniel Morcuende | 1 | AlmaLinux 9.7   |   3.13.12      | Tried `uv pip install "gammapy[all]==2.1rc1"` and got problems with `sherpa==4.18.0 has no usable wheels` |
+| Daniel Morcuende | 1 | AlmaLinux 9.7   |   3.12.12      | `uv init`, `uv add "gammapy[all]==2.1rc1"` worked fine |
 
 
 ## Failures
