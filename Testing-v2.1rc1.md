@@ -8,7 +8,7 @@
 | Kirsty Feijen    | 1 | Ubuntu 24.04.4  |   3.13.12      |        |
 | Daniel Morcuende | 1 | AlmaLinux 9.7   |   3.13.12      | No issues using `gammapy-2.1rc1-environment.yml` with conda/mamba|
 | Daniel Morcuende | 1 | AlmaLinux 9.7   |   3.12.12      | `uv init`, `uv add "gammapy[all]==2.1rc1"` worked fine |
-
+| Basmala Hekal    | 1 | Ubuntu 24.04.4  |   3.11.15      | No issues |
 
 ## Failures
 
