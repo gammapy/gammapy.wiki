@@ -8,7 +8,7 @@ The astropy [documentation](https://docs.astropy.org/en/stable/coordinates/commo
 
 The documentation also explains that a visible symptom of the issue with different origins for the two compared coordinate systems is that the separations calculated will differ depending on the order the coordinate frames are supplied to `separation()`. 
 
-Using this I checked how much it might matter in practice, and found this example
+Using this I checked how much it might matter in practice, and created this example
 
 ```
 t = Time("2010-05-22T00:00")
@@ -24,6 +24,6 @@ sky_sep = skycord.separation(fov_frame)
 diff = np.log10(np.abs(sky_sep-fov_sep).value)
 ```
 
-Which produces the following plot
-<img width="472" height="390" alt="FrameSepDiff" src="https://github.com/user-attachments/assets/10ce1500-df8f-4252-8b8e-d6522b229854" />
+Which produces the following plot:
 
+<img width="472" height="390" alt="FrameSepDiff" src="https://github.com/user-attachments/assets/6138755e-6b45-4c5a-83ca-9144f267cd31" />
