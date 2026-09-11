@@ -27,3 +27,7 @@ diff = np.log10(np.abs(sky_sep-fov_sep).value)
 Which produces the following plot:
 
 <img width="472" height="390" alt="FrameSepDiff" src="https://github.com/user-attachments/assets/6138755e-6b45-4c5a-83ca-9144f267cd31" />
+
+# Refactor `makers/utils.py`
+
+## Investigate current use of these functions
