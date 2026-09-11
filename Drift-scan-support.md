@@ -43,9 +43,9 @@ The relevant functions are:
 #### Uses of `make_map_exposure_true_energy`
 
 * 2 times in `gammapy/makers/map.py`
-* shown 1 times in `examples/tutorials/details/irfs.py`
 * 1 times in `gammapy/irf/edisp/map.py`
 * mentioned in pig-002
+* shown 1 times in `examples/tutorials/details/irfs.py`
 
 #### Uses of `make_effective_livetime_map`
 
