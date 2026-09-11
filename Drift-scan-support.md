@@ -65,3 +65,8 @@ The relevant functions are:
 * 1 times in `gammapy/makers/map.py`
 * 1 times in `gammapy/irf/edisp/map.py`
 
+#### Uses of `make_edisp_kernel_map`
+
+* 1 times in `gammapy/makers/map.py`
+* 1 times in `gammapy/irf/edisp/core.py`
+* shown 1 times in `examples/tutorials/details/irfs.py`
