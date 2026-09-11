@@ -39,3 +39,14 @@ The relevant functions are:
 * `make_psf_map`
 * `make_edisp_map`
 * `make_edisp_kernel_map`
+
+#### Uses of `make_map_exposure_true_energy`
+Uses:
+* 2 times in `gammapy/makers/map.py`
+* 1 times in `examples/tutorials/details/irfs.py`
+* 1 times in `gammapy/irf/edisp/map.py`
+* mentioned in pig-002
+
+#### Uses of `make_effective_livetime_map`
+Uses:
+* 1 times in `examples/tutorials/details/makers.py`
