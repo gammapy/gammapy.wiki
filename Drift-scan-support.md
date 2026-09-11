@@ -31,3 +31,11 @@ Which produces the following plot:
 # Refactor `makers/utils.py`
 
 ## Investigate current use of these functions
+The relevant functions are:
+
+* make_map_exposure_true_energy
+* make_effective_livetime_map
+* make_map_background_irf
+* make_psf_map
+* make_edisp_map
+* make_edisp_kernel_map
