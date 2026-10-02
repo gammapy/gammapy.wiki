@@ -1,10 +1,10 @@
 A collection of materials related to the implementation of support for drift scan observations.
 
 
-# Refactor `makers/utils.py`
+## Refactor `makers/utils.py`
 Project tracking [here](https://github.com/orgs/gammapy/projects/43)
 
-## Investigate current "external" use of these functions
+### Investigate current "external" use of these functions
 The relevant functions are:
 
 * `make_map_exposure_true_energy`
@@ -73,3 +73,5 @@ Which produces the following plot:
 
 <img width="472" height="390" alt="FrameSepDiff" src="https://github.com/user-attachments/assets/6138755e-6b45-4c5a-83ca-9144f267cd31" />
 
+## Conclusion
+The warning highlights a real issue, however we can manually ensure the correct order is always used and thus disable the warning. Implemented in [#6818](https://github.com/gammapy/gammapy/pull/6861)
