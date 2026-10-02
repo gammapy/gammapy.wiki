@@ -1,7 +1,19 @@
 A collection of materials related to the implementation of support for drift scan observations.
 
+# Goals
+ * Observation should make the field of view frame
+ * Maker should correctly handle the need to evaluate the IRF at multiple times during an observation due to the sky's rotation and calculate the correct "effective" IRF.
 
-## Refactor `makers/utils.py`
+The second goal is currently not clear how to achieve. Firstly because there is no existing method to determine how many time steps are needed nor is it clear how to best handle "holes" in the GTI during an observation. Secondly it's not clear how to best calculate the "effective" IRFs for one run, in particular because many IRFs need to be weighted by exposure but the current machinery assumes the IRF makers only return a single "combined" IRF. It might be necessary to compute the exposure two times, or maybe it will be solved by some more complicated machinery. 
+
+Alternatively, once a good number of valid time-steps are found for an observation could be split into smaller bits and each treated as a separate dataset for with only one IRF evaluation is needed, and then they get stacked using the existing machinery. 
+
+## Other notes
+The determination of how many time steps are appropriate to accurately treat a given observation needs to take into account the total live time, the pointing mode (drift or point), the IRFs provided (Spatial 1D IRFs require fewer steps than Spatial 2D IRFs) and probably the zenith angle of the object during the observation.
+
+## Hoist functionality in `makers/utils.py` to `MapDatasetMaker`
+All maker utils take a pointing to create a field of view, but it makes more sense that the maker asks the observation for a field of view and passes that to the projection functions. Thus most of the maker utils should live in the MapDatasetMaker. 
+
 Project tracking [here](https://github.com/orgs/gammapy/projects/43)
 
 ### Investigate current "external" use of these functions
