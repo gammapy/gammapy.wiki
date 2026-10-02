@@ -4,7 +4,7 @@ A collection of materials related to the implementation of support for drift sca
 # Refactor `makers/utils.py`
 Project tracking [here](https://github.com/orgs/gammapy/projects/43)
 
-## Investigate current use of these functions
+## Investigate current "external" use of these functions
 The relevant functions are:
 
 * `make_map_exposure_true_energy`
