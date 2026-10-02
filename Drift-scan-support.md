@@ -33,6 +33,8 @@ The relevant functions are:
 * mentioned in pig-002
 * shown 1 times in `examples/tutorials/details/irfs.py`
 
+The situation in MapDatasetMaker with both a make_exposure and a maker_exposure_irf is a bit confusing and can probably be cleaned up.
+
 #### Uses of `make_effective_livetime_map`
 
 * shown 1 times in `examples/tutorials/details/makers.py`
