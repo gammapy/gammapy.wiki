@@ -8,7 +8,18 @@ The second goal is currently not clear how to achieve. Firstly because there is 
 
 Alternatively, once a good number of valid time-steps are found for an observation could be split into smaller bits and each treated as a separate dataset for with only one IRF evaluation is needed, and then they get stacked using the existing machinery. 
 
-## Other notes
+# Plan
+
+Priority to add full support for asymmetric IRFs over optimising for the Neutrino use case of very long datasets (~ 1 year).
+
+Try to add support using the simplest possible change, then seek to find more optimised implementation. 
+
+## Next step
+Add support for the time averaging by simply splitting 30 min observation into 1 min time bins, project as usual, then stack `IRFMap`s.
+
+# Other notes
+
+## Time step finding
 The determination of how many time steps are appropriate to accurately treat a given observation needs to take into account the total live time, the pointing mode (drift or point), the IRFs provided (Spatial 1D IRFs require fewer steps than Spatial 2D IRFs) and probably the zenith angle of the object during the observation.
 
 ## Hoist functionality in `makers/utils.py` to `MapDatasetMaker`
