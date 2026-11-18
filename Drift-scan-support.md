@@ -14,6 +14,8 @@ Priority to add full support for asymmetric IRFs over optimising for the Neutrin
 
 Try to add support using the simplest possible change, then seek to find more optimised implementation. 
 
+First step is to make a prototype with where an observation is split into smaller bits using the time step algorithm the background uses, each partial observation used to project IRFs to a IRFMap which is then stacked with as the code loops over the observations.
+
 ## Next step
 Add support for the time averaging by simply splitting 30 min observation into 1 min time bins, project as usual, then stack `IRFMap`s.
 
