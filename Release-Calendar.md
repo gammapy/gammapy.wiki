@@ -2,9 +2,9 @@ The general scheme for Gammapy's releases is detailed in [PIG23](https://github.
 
 | Event                  | Scheduled Date | Actual Date |
 |------------------------|----------------|-------------|
-| v2.2 Release           |  2026-10-02    |   TODO      |
-| v2.2 Release Candidate |      --        |   TODO      |
-| v2.2 Feature Freeze    |      --        |   TODO      |
+| v2.2 Release           |  2026-10-02    | 2026-11-27  |
+| v2.2 Release Candidate |      --        | 2026-11-19  |
+| v2.2 Feature Freeze    |      --        | 2026-11-02  |
 | v2.1 Release           |  2026-03-13    | 2026-04-02  |
 | v2.1 Release Candidate |      --        | 2026-03-30  |
 | v2.1 Feature Freeze    |    --          | 2026-03-23  |
